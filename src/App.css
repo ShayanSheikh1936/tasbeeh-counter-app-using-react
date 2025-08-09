@@ -1,0 +1,124 @@
+/* App.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: url("https://cdn.vectorstock.com/i/500p/59/16/golden-wave-sparkle-background-vector-22455916.jpg")
+    no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  
+}
+
+.tasbeeh-container {
+  background:url(./assets/steptodown.com306016.jpg) ;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(6px);
+  border-radius: 20px;
+}
+
+.tasbeeh-box {
+  backdrop-filter: blur(6px);
+  background: transparent;
+  padding: 0 20px 0 20px;
+  border-radius: 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  border: 3px solid goldenrod;
+  position: relative;
+}
+
+.tasbeeh-image {
+  width: 90px;
+}
+
+.tasbeeh-title {
+  font-size: 2rem;
+  /* margin-bottom: 5px; */
+  background:url(./assets/steptodown.com306016.jpg) ;
+  background-clip: text;
+  -webkit-background-clip: text;
+  background-size: 200%;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+  letter-spacing: 1px;
+  animation: gradient-text 2s linear infinite;
+}
+@keyframes gradient-text {
+  to{
+    background-position: 200%;
+  }
+}
+
+.tasbeeh-display {
+  font-size: 2.5rem;
+  color: #0f172a;
+  margin-bottom: 1.5rem;
+  border: 3px dashed goldenrod;
+  border-radius: 16px;
+  padding: 0.5rem 0;
+  background: transparent;
+  font-weight: bold;
+}
+
+.tasbeeh-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.tasbeeh-btn {
+  flex: 1 1 30%;
+  padding: 1rem;
+  font-size: 1.4rem;
+  font-weight: bold;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #fff;
+  min-width: 90px;
+}
+
+.increment {
+  background-color: #19875463;
+}
+
+.increment:hover {
+  background-color: #157347;
+}
+
+.decrement {
+  background-color: #dc354656;
+}
+
+.decrement:hover {
+  background-color: #c82333;
+}
+
+.reset {
+  background-color: #0d6dfd62;
+}
+
+.reset:hover {
+  background-color: #0b5ed7;
+}
+
+.tasbeeh-footer {
+  background: url(https://www.shutterstock.com/image-vector/luxury-black-golden-metal-gradient-260nw-2263408619.jpg);
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  animation: gradient-text 2s linear infinite;
+  font-style: italic;
+  color: #333;
+  font-size: 0.95rem;
+}
